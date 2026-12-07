@@ -1,0 +1,9 @@
+# Build output
+out/
+build/
+
+# Generated recompilation output
+generated/
+
+# macOS
+.DS_Store
